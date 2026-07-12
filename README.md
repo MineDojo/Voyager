@@ -67,7 +67,7 @@ Follow the instructions in [Minecraft Login Tutorial](installation/minecraft_ins
 
 ## Fabric Mods Install
 
-You need to install fabric mods to support all the features in Voyager. Remember to use the correct Fabric version of all the mods. 
+You need to install fabric mods to support all the features in Voyager. Remember to use the correct Fabric version of all the mods.
 
 Follow the instructions in [Fabric Mods Install](installation/fabric_mods_install.md) to install the mods.
 
@@ -101,7 +101,7 @@ voyager.learn()
   1. Select `Singleplayer` and press `Create New World`.
   2. Set Game Mode to `Creative` and Difficulty to `Peaceful`.
   3. After the world is created, press `Esc` key and press `Open to LAN`.
-  4. Select `Allow cheats: ON` and press `Start LAN World`. You will see the bot join the world soon. 
+  4. Select `Allow cheats: ON` and press `Start LAN World`. You will see the bot join the world soon.
 
 # Resume from a checkpoint during learning
 
@@ -128,7 +128,7 @@ voyager = Voyager(
     azure_login=azure_login,
     openai_api_key=openai_api_key,
     skill_library_dir="./skill_library/trial1", # Load a learned skill library.
-    ckpt_dir="YOUR_CKPT_DIR", # Feel free to use a new dir. Do not use the same dir as skill library because new events will still be recorded to ckpt_dir. 
+    ckpt_dir="YOUR_CKPT_DIR", # Feel free to use a new dir. Do not use the same dir as skill library because new events will still be recorded to ckpt_dir.
     resume=False, # Do not resume from a skill library because this is not learning.
 )
 ```
@@ -150,7 +150,7 @@ If you have any questions, please check our [FAQ](FAQ.md) first before opening a
 
 # Paper and Citation
 
-If you find our work useful, please consider citing us! 
+If you find our work useful, please consider citing us!
 
 ```bibtex
 @article{wang2023voyager,

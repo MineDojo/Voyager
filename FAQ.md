@@ -25,7 +25,7 @@ There are many reasons that may cause this problem. You can try with following s
     node index.js
     ```
    If you see `Server started on port {PORT}`, then your installation is correct. You can kill the process by `Ctrl+C`.
-2. Make sure you install Fabric correctly. You should be able to select the Fabric version in the Minecraft launcher. 
+2. Make sure you install Fabric correctly. You should be able to select the Fabric version in the Minecraft launcher.
 3. Each Mineflayer process can only listen to one port. If you want to start multiple instances of `Voyager`, you need to manually change the port when initialization:
     ```python
     from voyager import Voyager
@@ -34,7 +34,7 @@ There are many reasons that may cause this problem. You can try with following s
         ...
     )
     ```
-   
+
 ## I saw the bot left and rejoin the game after each task.
 
 After completing each task, we'll reset the environment, which means the bot will exit and rejoin the game. This reset is necessary to synchronize Mineflayer with the Minecraft game. We do this because certain commands we utilize might result in lag on the Mineflayer side, causing the inventory stored in Mineflayer to differ from the actual inventory in the game. However, if you wish to avoid the reset, you can use `voyager.learn(reset_env=False)` and consider increasing the `env_wait_ticks` value. This will provide Mineflayer with additional time to sync with the Minecraft game.
